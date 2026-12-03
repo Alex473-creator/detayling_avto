@@ -1,0 +1,650 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Детейлинг автомобилей в Магнитогорске — детейлинг.мгт</title>
+<meta name="description" content="Полировка, керамика, химчистка салона и детейлинг-мойка в Магнитогорске. Диагностика ЛКП толщиномером бесплатно, гарантия 12 месяцев, выдача в день записи.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#000000; --panel:#121212; --panel2:#1b1b1b; --panel3:#242424;
+  --line:#2a2a2a; --acc:#DC143C; --acc-soft:rgba(220,20,60,.14);
+  --txt:#f2f2f2; --mut:#9a9a9a; --max:1440px; --sect:120px; --r:14px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font:400 17px/1.65 'Jost',sans-serif;overflow-x:hidden}
+html,body{scroll-padding-top:84px}
+img,iframe{max-width:100%}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 40px}
+section{padding:var(--sect) 0}
+h1,h2,h3,.n,.p-price{font-family:'Russo One',sans-serif;font-weight:400;letter-spacing:.01em}
+h1{font-size:clamp(34px,4.6vw,60px);line-height:1.08;overflow-wrap:break-word}
+h2{font-size:clamp(26px,3vw,40px);line-height:1.15;margin-bottom:14px}
+h3{font-size:20px}
+h1 em{font-style:normal;color:transparent;-webkit-text-stroke:2px var(--acc);text-stroke:2px var(--acc)}
+.sub{color:var(--mut);max-width:720px;margin-bottom:40px}
+.g12{display:grid;grid-template-columns:repeat(12,1fr);gap:24px}
+.g12>*{min-width:0}
+.c3{grid-column:span 3}.c4{grid-column:span 4}.c5{grid-column:span 5}
+.c6{grid-column:span 6}.c7{grid-column:span 7}.c8{grid-column:span 8}.c12{grid-column:span 12}
+
+/* кнопки */
+.btn{display:inline-flex;align-items:center;justify-content:center;height:54px;padding:0 30px;border-radius:12px;font-family:'Russo One',sans-serif;font-size:15px;letter-spacing:.04em;text-decoration:none;cursor:pointer;border:1px solid transparent;transition:transform .25s,box-shadow .25s,background .25s,border-color .25s;white-space:nowrap}
+.btn-acc{background:var(--acc);color:#fff;border-color:var(--acc)}
+.btn-ghost{background:transparent;color:var(--txt);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--acc);color:var(--acc)}
+
+/* шапка */
+.hdr{position:sticky;top:0;z-index:50;background:rgba(0,0,0,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hdr-in{display:flex;align-items:center;gap:28px;height:72px}
+.logo{font-family:'Russo One',sans-serif;font-size:19px;color:var(--txt);text-decoration:none;letter-spacing:.02em;white-space:nowrap}
+.logo em{font-style:normal;color:var(--acc)}
+.nav{display:flex;align-items:center;gap:4px;margin-left:auto}
+.nav a{color:var(--mut);text-decoration:none;font-size:15px;padding:10px 14px;border-radius:10px;transition:color .2s,background .2s}
+.nav a:hover{color:var(--txt);background:var(--panel2)}
+.hdr-tel{margin-left:8px;height:46px;padding:0 22px;font-size:14px}
+.burger{display:none;width:48px;height:48px;border:1px solid var(--line);border-radius:12px;background:var(--panel2);cursor:pointer;position:relative;flex:none}
+.burger span,.burger::before,.burger::after{content:"";position:absolute;left:13px;right:13px;height:2px;background:var(--txt);transition:.25s}
+.burger::before{top:15px}.burger span{top:23px}.burger::after{top:31px}
+.nav-tel{display:none}
+
+/* герой */
+.crumbs{color:var(--acc);font-size:13px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:18px}
+.hero .lead{font-size:clamp(17px,1.6vw,21px);color:var(--mut);max-width:640px;margin:18px 0 28px}
+.hero .lead b{color:var(--txt)}
+.hero-stats{display:flex;gap:34px;flex-wrap:wrap;margin-bottom:34px}
+.hero-stats b{display:block;font-family:'Russo One',sans-serif;font-size:clamp(26px,2.6vw,38px);color:var(--acc)}
+.hero-stats i{font-style:normal;font-size:14px;color:var(--mut)}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.hero-media{position:relative;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);aspect-ratio:4/3;align-self:center}
+.hero-media img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-media figcaption{position:absolute;left:0;right:0;bottom:0;padding:14px 18px;font-size:13px;color:var(--txt);background:linear-gradient(transparent,rgba(0,0,0,.85))}
+
+/* условия */
+.conds h3{margin-bottom:6px}
+.conds-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:20px;margin-top:34px}
+.cond{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:22px 20px;transition:transform .25s,border-color .25s,box-shadow .25s}
+.cond b{display:block;margin-bottom:8px;font-size:16px}
+.cond p{font-size:14.5px;color:var(--mut);line-height:1.55}
+
+/* формула */
+.chain{font-size:clamp(17px,1.7vw,21px);max-width:760px;margin-bottom:44px}
+.chain b{color:var(--acc);font-weight:600}
+.notes .card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:26px 24px;transition:transform .25s,border-color .25s,box-shadow .25s}
+.card b{display:block;margin-bottom:10px;font-size:17px}
+.card p{color:var(--mut);font-size:15.5px}
+
+/* шаги */
+.step{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:26px 24px;position:relative;transition:transform .25s,border-color .25s,box-shadow .25s}
+.step .n{font-size:34px;color:transparent;-webkit-text-stroke:1.5px var(--acc);margin-bottom:14px}
+.step h3{margin-bottom:10px}
+.step p{color:var(--mut);font-size:15px}
+
+/* каталог услуг */
+.calc-form{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:30px}
+.f-group{margin-bottom:26px}
+.f-group>label,.f-group>.f-label{display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin-bottom:12px}
+select,input[type=text]{width:100%;height:52px;background:var(--panel2);border:1px solid var(--line);border-radius:12px;color:var(--txt);padding:0 16px;font:400 16px 'Jost',sans-serif;touch-action:manipulation}
+select:focus,input:focus{outline:none;border-color:var(--acc)}
+.seg{display:flex;gap:10px;flex-wrap:wrap}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg label{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border:1px solid var(--line);border-radius:10px;color:var(--mut);cursor:pointer;font-size:15px;transition:.2s;touch-action:manipulation}
+.seg input:checked+label{border-color:var(--acc);color:var(--txt);background:var(--acc-soft)}
+input[type=range]{width:100%;-webkit-appearance:none;appearance:none;height:4px;border-radius:2px;background:var(--line);touch-action:manipulation}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:var(--acc);border:3px solid #000;box-shadow:0 0 0 1px var(--acc);cursor:pointer}
+input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:var(--acc);border:3px solid #000;cursor:pointer}
+.rng-val{font-family:'Russo One',sans-serif;color:var(--acc);font-size:15px}
+.checks{display:grid;gap:10px}
+.checks label{display:flex;align-items:center;gap:12px;min-height:44px;color:var(--txt);cursor:pointer;font-size:15.5px;touch-action:manipulation}
+.checks input{width:20px;height:20px;accent-color:var(--acc);flex:none}
+.checks i{font-style:normal;color:var(--mut);margin-left:auto;font-size:14px;white-space:nowrap}
+.receipt{background:#f4f2ee;color:#161616;border-radius:var(--r);padding:30px;align-self:start;font-family:'Jost',sans-serif}
+.receipt .rc-head{font-family:'Russo One',sans-serif;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#7a7a72;border-bottom:2px dashed #d8d4ca;padding-bottom:14px;margin-bottom:18px}
+.rc-row{display:flex;justify-content:space-between;gap:16px;padding:9px 0;font-size:15px;border-bottom:1px dashed #d8d4ca}
+.rc-row span:first-child{color:#6d6a62}
+.rc-row span:last-child{font-weight:600;text-align:right}
+.rc-total{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:18px 0 6px}
+.rc-total span:first-child{font-size:15px;color:#6d6a62}
+.rc-total b{font-family:'Russo One',sans-serif;font-size:clamp(26px,2.4vw,36px);color:var(--acc);white-space:nowrap}
+.rc-note{font-size:14px;color:#6d6a62;margin:14px 0 18px}
+.rc-tel{display:block;text-align:center;font-family:'Russo One',sans-serif;color:var(--acc);text-decoration:none;font-size:20px;margin-bottom:16px}
+.rc-btn{width:100%;border:none}
+.rc-foot{font-size:12.5px;color:#8b887f;text-align:center;margin-top:14px}
+
+/* теги */
+.tags-cloud{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.tag{border:1px solid var(--line);border-radius:10px;padding:10px 18px;font-size:15px;color:var(--mut);transition:transform .25s,color .25s,border-color .25s;transform:rotate(-.6deg)}
+.tag:nth-child(even){transform:rotate(.6deg)}
+.tag.hot{border-color:var(--acc);color:var(--txt)}
+.tags .note{color:var(--mut);font-size:16px;max-width:760px}
+
+/* работы */
+.works-grid .work-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:transform .25s,border-color .25s,box-shadow .25s}
+.work-card figure{aspect-ratio:3/2;overflow:hidden;margin:0}
+.work-card img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.work-card .wc-in{padding:20px 20px 22px}
+.work-card h3{margin-bottom:6px;font-size:18px}
+.wc-meta{font-size:14px;color:var(--mut);margin-bottom:10px}
+.wc-price{font-family:'Russo One',sans-serif;color:var(--acc);font-size:19px}
+.work-card .wc-note{font-size:14px;color:var(--mut);margin-top:10px;line-height:1.5}
+
+/* вилки цен */
+.price-row{display:flex;align-items:center;gap:18px;padding:20px 4px;border-bottom:1px solid var(--line);transition:border-color .25s}
+.p-dot{width:10px;height:10px;border-radius:3px;background:var(--acc);flex:none}
+.p-main{flex:1;min-width:0}
+.p-name{font-size:17px;transition:color .25s}
+.p-name b{font-family:'Russo One',sans-serif;font-weight:400;font-size:17px}
+.p-desc{font-size:14px;color:var(--mut);margin-top:2px}
+.p-price{font-size:17px;color:var(--txt);white-space:nowrap;transition:transform .25s,color .25s}
+.prices .fine{margin-top:22px;color:var(--mut);font-size:14.5px}
+
+/* офис */
+.office-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:26px;align-self:start}
+.office-card h3{margin-bottom:16px}
+.office-card ul{list-style:none;display:grid;gap:14px}
+.office-card li{font-size:15px;color:var(--mut)}
+.office-card li b{color:var(--txt);font-weight:600}
+.office-card .btn{width:100%;margin-top:20px}
+.map-wrap{border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.map-wrap iframe{width:100%;height:480px;border:0;display:block;background:var(--panel)}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--panel);margin-bottom:12px;overflow:hidden}
+.faq-q{width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:18px 20px;background:none;border:none;color:var(--txt);font:500 17px 'Jost',sans-serif;text-align:left;cursor:pointer;transition:border-color .25s;touch-action:manipulation}
+.fx{font-family:'Russo One',sans-serif;color:var(--acc);font-size:22px;transition:transform .25s;flex:none}
+.faq-a{display:none;padding:0 20px 20px;color:var(--mut);font-size:15.5px}
+.faq-item.open .faq-a{display:block}
+.faq-item.open .fx{transform:rotate(45deg)}
+
+/* заявка */
+.book-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.book .lead{font-size:18px;color:var(--mut);margin-bottom:26px}
+.book-tel{font-family:'Russo One',sans-serif;font-size:clamp(26px,2.6vw,36px);color:var(--txt);text-decoration:none;display:inline-block;position:relative}
+.book-tel::after{content:"";position:absolute;left:0;bottom:-6px;height:2px;width:36%;background:var(--acc);transition:width .35s}
+.book-wa{display:inline-block;margin-top:18px;text-decoration:none;color:var(--acc);border-bottom:1px dashed var(--acc)}
+.book small{display:block;color:var(--mut);margin-top:12px;font-size:14px}
+.b-form{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:30px;display:grid;gap:16px}
+.b-form label{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+.b-form input::placeholder,.b-form textarea::placeholder{color:#6b6b6b}
+textarea{width:100%;background:var(--panel2);border:1px solid var(--line);border-radius:12px;color:var(--txt);padding:14px 16px;font:400 16px 'Jost',sans-serif;min-height:96px;resize:vertical;touch-action:manipulation}
+.b-ok{display:none;background:var(--acc-soft);border:1px solid var(--acc);color:var(--txt);border-radius:12px;padding:14px 18px;font-size:15.5px}
+.b-err{color:var(--acc);font-size:14px;display:none}
+.b-form.invalid .b-err{display:block}
+.b-note{font-size:13px;color:var(--mut)}
+
+/* футер */
+footer{border-top:1px solid var(--line);padding:36px 0;margin-top:var(--sect)}
+.foot-in{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.foot-in nav{margin-left:auto;display:flex;gap:18px;flex-wrap:wrap}
+.foot-in a{color:var(--mut);text-decoration:none;font-size:14.5px}
+.foot-in a:hover{color:var(--acc)}
+
+/* мобильная панель и наверх */
+.mob-bar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 14px calc(10px + env(safe-area-inset-bottom));gap:10px;background:rgba(0,0,0,.92);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.mob-bar .btn{flex:1;height:50px;font-size:14px;padding:0 12px}
+.to-top{position:fixed;right:18px;bottom:88px;z-index:55;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--panel2);color:var(--txt);font-size:18px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s}
+.to-top.show{opacity:1;pointer-events:auto}
+
+/* анимации наведения — только для мыши */
+@media (hover:hover){
+  .btn-acc:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(220,20,60,.35)}
+  .btn-ghost:hover{transform:translateY(-3px)}
+  .hdr-tel:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(220,20,60,.3)}
+  .cond:hover,.notes .card:hover,.step:hover,.work-card:hover,.office-card:hover{transform:translateY(-6px);border-color:var(--acc);box-shadow:0 14px 34px rgba(0,0,0,.5)}
+  .work-card:hover img{transform:scale(1.05)}
+  .tag:hover{transform:translateY(-3px) rotate(0);border-color:var(--acc);color:var(--txt)}
+  .price-row:hover .p-name{color:var(--acc)}
+  .price-row:hover .p-price{transform:translateX(-4px);color:var(--acc)}
+  .faq-q:hover{border-color:var(--acc)}
+  .book-tel:hover::after{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+
+/* планшет и ноутбук */
+@media (max-width:1280px){
+  .wrap{padding:0 32px}
+  .step{grid-column:span 6}
+}
+@media (max-width:1100px){
+  .c3,.c4,.c5,.c6,.c7,.c8{grid-column:span 12}
+  .hero-media{order:-1;max-height:380px}
+  .calc-form{order:2}
+  .conds-grid{grid-template-columns:1fr 1fr}
+  .works-grid{gap:20px}
+  .book-grid{grid-template-columns:1fr;gap:34px}
+  .map-wrap iframe{height:380px}
+}
+/* мобильный */
+@media (max-width:720px){
+  :root{--sect:64px}
+  .wrap{padding:0 16px}
+  section{padding:var(--sect) 0}
+  .hdr-in{gap:14px;height:64px}
+  .hdr-tel{display:none}
+  .burger{display:block;margin-left:auto}
+  .nav{position:absolute;top:64px;left:0;right:0;display:none;flex-direction:column;align-items:stretch;gap:2px;background:#000;border-bottom:1px solid var(--line);padding:10px 16px 18px}
+  .nav.open{display:flex}
+  .nav a{padding:13px 12px;font-size:16px;border-radius:10px}
+  .nav-tel{display:inline-flex;width:100%;margin:12px 0 0}
+  .hero .lead{font-size:17px;margin:14px 0 22px}
+  .hero-stats{gap:18px 26px;margin-bottom:26px}
+  .hero-stats b{font-size:26px}
+  .hero-stats i{font-size:13px}
+  .btns{flex-direction:column;align-items:stretch}
+  .btns .btn{width:100%}
+  .conds-grid{grid-template-columns:1fr;gap:14px}
+  .cond{padding:18px 16px}
+  .step{grid-column:span 12;padding:20px 16px}
+  .calc-form{padding:20px 16px;order:2}
+  .f-group{margin-bottom:20px}
+  .receipt{padding:22px 16px}
+  .rc-row{font-size:14px}
+  .rc-total b{font-size:26px}
+  .rc-tel{font-size:17px}
+  .checks i{font-size:13px}
+  .tag{padding:8px 13px;font-size:13.5px}
+  .price-row{gap:12px;align-items:flex-start;flex-wrap:wrap;padding:16px 2px}
+  .p-dot{margin-top:7px}
+  .p-price{width:100%;padding-left:22px;font-size:16px}
+  .office-card{padding:20px 16px}
+  .map-wrap iframe{height:320px}
+  .faq-q{font-size:16px;padding:15px 14px}
+  .faq-a{padding:0 14px 16px;font-size:15px}
+  .b-form{padding:20px 16px}
+  .work-card .wc-in{padding:16px}
+  .book-tel{font-size:24px}
+  .mob-bar{display:flex}
+  footer{margin-top:var(--sect);padding-bottom:90px}
+  .foot-in{flex-direction:column;align-items:flex-start;gap:12px}
+  .foot-in nav{margin-left:0}
+  .to-top{bottom:96px;right:12px}
+}
+
+/* каталог услуг */
+.svc-group{margin-top:46px}
+.svc-group:first-of-type{margin-top:0}
+.svc-group h3{display:flex;align-items:center;gap:16px;margin-bottom:24px}
+.svc-group h3 i{display:block;width:44px;height:2px;background:var(--acc);flex:none}
+.svc-grid{gap:20px}
+@media (max-width:1100px) and (min-width:768px){
+  .svc-grid .c3,.svc-grid .c4{grid-column:span 6}
+}
+@media (max-width:720px){
+  .svc-group h3 i{display:none}
+  .svc-group{margin-top:36px}
+}
+</style>
+</head>
+<body>
+<header class="hdr"><div class="wrap hdr-in">
+  <a class="logo" href="#top">детейлинг<em>.</em>мгт</a>
+  <nav class="nav" id="nav">
+    <a href="#formula">Как это работает</a>
+    <a href="#services">Услуги</a>
+    <a href="#works">Работы</a>
+    <a href="#prices">Цены</a>
+    <a href="#office">Офис</a>
+    <a href="#faq">Вопросы</a>
+    <a class="btn btn-acc nav-tel" href="tel:+79000000000">Позвонить · +7 900 000-00-00</a>
+  </nav>
+  <a class="btn btn-acc hdr-tel" href="tel:+79000000000">+7 900 000-00-00</a>
+  <button class="burger" id="burger" aria-label="Меню"><span></span></button>
+</div></header>
+
+<main id="top">
+
+<!-- ГЕРОЙ -->
+<section class="hero"><div class="wrap">
+  <p class="crumbs">детейлинг-студия · магнитогорск · без выходных</p>
+  <h1>Твоя машина — как из салона. <em>Сегодня.</em></h1>
+  <div class="g12">
+    <div class="c7">
+      <p class="lead">Полировка, керамика, химчистка салона и детейлинг-мойка <b>в день записи</b>. Запущенный салон, голограммы ЛКП, водный камень, затёртый руль — берём то, что обычные мойки не берут.</p>
+      <div class="hero-stats">
+        <div><b>12 мес</b><i>гарантия на керамику</i></div>
+        <div><b>1 день</b><i>комплекс на легковую</i></div>
+        <div><b>600+</b><i>машин обработано с 2019</i></div>
+      </div>
+      <div class="btns">
+        <a class="btn btn-acc" href="#services">Смотреть услуги</a>
+        <a class="btn btn-ghost" href="#book">Записаться</a>
+      </div>
+    </div>
+    <div class="c5">
+      <figure class="hero-media">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Water%20sprays%20from%20a%20power%20washer%20onto%20a%20black%20car%20as%20steam%20rises%2C%20highlighting%20the%20cleaning%20process.jpg?width=1200" alt="Детейлинг-мойка кузова" fetchpriority="high" decoding="async">
+        <figcaption>детейлинг-мойка · этап подготовки кузова</figcaption>
+      </figure>
+    </div>
+  </div>
+</div></section>
+
+<!-- УСЛОВИЯ -->
+<section class="conds"><div class="wrap">
+  <h3>Условия без звёздочек</h3>
+  <div class="conds-grid">
+    <div class="cond"><b>Диагностика бесплатно</b><p>Толщиномер, замер ЛКП и осмотр салона — до начала работ и без предоплаты.</p></div>
+    <div class="cond"><b>Гарантия 12 мес</b><p>На керамику и покрытия — по договору. Уход по памятке — покрытие обновим бесплатно.</p></div>
+    <div class="cond"><b>Выдача в день записи</b><p>Легковая — комплекс за один день. Кроссовер — на следующее утро.</p></div>
+    <div class="cond"><b>Трансфер</b><p>Заберём машину и привезём обратно. По городу бесплатно при заказе от 15 тысяч.</p></div>
+    <div class="cond"><b>Смета не растёт</b><p>Цена фиксируется в договоре после диагностики — до начала работ. Доплат «по факту» нет.</p></div>
+  </div>
+</div></section>
+
+<!-- ФОРМУЛА -->
+<section id="formula"><div class="wrap">
+  <h2>Формула детейлинга</h2>
+  <p class="chain">Звонок <b>→</b> диагностика за 15 минут <b>→</b> запись на сегодня <b>→</b> выдача в тот же день. Каждый этап — по технологии, без «наварю побыстрее».</p>
+  <div class="g12 notes">
+    <div class="c4 card"><b>По фото тоже скажем</b><p>Пришли фото кузова и салона в мессенджер — назовём предварительную смету ещё до записи. Если совпадёт с оценкой после диагностики — значит, так и есть.</p></div>
+    <div class="c4 card"><b>Заберём и привезём</b><p>Неудобно приехать? Трансфер по городу — бесплатно при заказе от 15 тысяч. Работаем по записи, очередь — не больше двух машин в день на пост.</p></div>
+    <div class="c4 card"><b>Фиксированная смета</b><p>После диагностики подписываем договор с итоговой ценой. В процессе она не растёт: если видим что-то новое — звоним и согласуем до работы.</p></div>
+  </div>
+</div></section>
+
+<!-- ШАГИ -->
+<section id="steps"><div class="wrap">
+  <h2>Четыре шага — и машина как новая</h2>
+  <p class="sub">Тот же порядок, что и в оффере, только по этапам — чтобы ты знал, что происходит с машиной на каждом шаге.</p>
+  <div class="g12">
+    <div class="c3 step"><div class="n">01</div><h3>Диагностика</h3><p>Замеряем ЛКП толщиномером, показываем проблемные зоны под лампами и согласовываем объём работ. 15–20 минут.</p></div>
+    <div class="c3 step"><div class="n">02</div><h3>Подготовка</h3><p>Детейлинг-мойка, деконтаминация, обезжиривание, химчистка салона — база, от которой зависит всё остальное.</p></div>
+    <div class="c3 step"><div class="n">03</div><h3>Работа</h3><p>Полировка в 2–3 этапа, керамика или оклейка. Каждый слой — по выдержке и технологии, без «сушим феном».</p></div>
+    <div class="c3 step"><div class="n">04</div><h3>Контроль</h3><p>Приёмо-сдаточный свет: панель за панелью, снимаем показания, показываем результат до и после. Выдаём памятку по уходу.</p></div>
+  </div>
+</div></section>
+
+<!-- УСЛУГИ -->
+<section id="services"><div class="wrap">
+  <h2>Услуги детейлинга</h2>
+  <p class="sub">Полный каталог: экстерьер, интерьер и специализированные работы. Цены — ориентиры для легковых машин, точную смету назовём после диагностики.</p>
+  <div class="svc-group"><h3>Экстерьер<i></i></h3><div class="g12 svc-grid">
+    <div class="c3 work-card">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Auto%20wash%20interior.jpg?width=800" alt="Двухфазная мойка кузова" loading="lazy" decoding="async"></figure>
+      <div class="wc-in"><h3>Двухфазная и трёхфазная мойка</h3><p class="wc-note">Сначала бесконтактно смываем основную грязь, потом моем кузов вручную специальными шампунями. На третьем этапе — консервант или лёгкий защитный состав. Убирает не просто пыль, а статические загрязнения и остатки реагентов.</p><div class="wc-price">от 2 500 ₽</div></div>
+    </div>
+    <div class="c3 work-card">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/AZ%20Auto%20Detailing.jpg?width=800" alt="Ручная мойка автомобиля" loading="lazy" decoding="async"></figure>
+      <div class="wc-in"><h3>Очистка глиной</h3><p class="wc-note">Удаляет въевшиеся частицы — металлическую пыль, битум, следы насекомых, которые не берёт шампунь. Нужна как подготовка к полировке и защитным покрытиям.</p><div class="wc-price">от 1 500 ₽</div></div>
+    </div>
+    <div class="c3 work-card">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Lucidatura%20Veicolo%20Auto%20Detailing.jpg?width=800" alt="Полировка кузова" loading="lazy" decoding="async"></figure>
+      <div class="wc-in"><h3>Полировка кузова</h3><p class="wc-note">Абразивная — убирает царапины и «паутинку» в лаке. Финишная — снимает голограммы и даёт ровный блеск. Защитная — лёгкая полировка с воском или мягким составом.</p><div class="wc-price">от 12 000 ₽</div></div>
+    </div>
+    <div class="c3 work-card">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Water%20beads%20cover%20the%20surface%20of%20a%20black%20car%20parked%20outside%20as%20rain%20falls%20steadily.jpg?width=800" alt="Керамическое покрытие кузова" loading="lazy" decoding="async"></figure>
+      <div class="wc-in"><h3>Защитные покрытия</h3><p class="wc-note">Керамика, жидкое стекло, воск, «антидождь» на стёкла. Защищают от воды, грязи, ультрафиолета и мелких повреждений, придают глубокий блеск.</p><div class="wc-price">от 15 000 ₽</div></div>
+    </div>
+    <div class="c3 work-card">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Dirty%20Porsche%20Tire.jpg?width=800" alt="Очистка диска от тормозной пыли" loading="lazy" decoding="async"></figure>
+      <div class="wc-in"><h3>Диски и шины</h3><p class="wc-note">Диски очищаем от тормозной пыли и въевшейся грязи специальными составами, по желанию полируем и наносим защитное покрытие. Шины черним — косметика, которая защищает резину от пересыхания.</p><div class="wc-price">от 1 500 ₽</div></div>
+    </div>
+    <div class="c3 work-card">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Headlight%20polishing.jpg?width=800" alt="Полировка фары" loading="lazy" decoding="async"></figure>
+      <div class="wc-in"><h3>Фары и стёкла</h3><p class="wc-note">Полировка фар убирает помутнение и возвращает прозрачность, полировка лобового стекла — мелкие царапины. Сверху — гидрофобные составы.</p><div class="wc-price">от 2 000 ₽</div></div>
+    </div>
+    <div class="c3 work-card">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Wrapping%20process.jpg?width=800" alt="Оклейка кузова плёнкой" loading="lazy" decoding="async"></figure>
+      <div class="wc-in"><h3>Оклейка плёнками</h3><p class="wc-note">Полиуретановой плёнкой закрываем «зоны риска»: капот, бампер, крылья, зеркала, стойки. Это защита от сколов и пескоструя.</p><div class="wc-price">по объекту</div></div>
+    </div>
+    <div class="c3 work-card">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mazda%20rx-8%20engine%20bay%20with%20cover%20removed.jpg?width=800" alt="Мойка кузова под давлением" loading="lazy" decoding="async"></figure>
+      <div class="wc-in"><h3>Подкапотное и днище</h3><p class="wc-note">Двигатель моем диэлектрическими составами — без риска для электроники. Днище и арки — от соли, реагентов и грязи, которые ускоряют коррозию.</p><div class="wc-price">от 3 000 ₽</div></div>
+    </div>
+  </div></div>
+  <div class="svc-group"><h3>Интерьер<i></i></h3><div class="g12 svc-grid">
+    <div class="c6 work-card">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A5%D0%B8%D0%BC%D1%87%D0%B8%D1%81%D1%82%D0%BA%D0%B0%20%D1%81%D0%B0%D0%BB%D0%BE%D0%BD%D0%B02.jpg?width=800" alt="Химчистка салона" loading="lazy" decoding="async"></figure>
+      <div class="wc-in"><h3>Химчистка салона</h3><p class="wc-note">Полная или локальная: пятна, запахи, пыль из стыков и воздуховодов. Сиденья, потолок, ковролин, дверные карты. Для ткани, кожи и алькантары — свои составы.</p><div class="wc-price">от 9 000 ₽</div></div>
+    </div>
+    <div class="c6 work-card">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Leather%20car%20interior%20%28Unsplash%29.jpg?width=800" alt="Уход за кожей салона" loading="lazy" decoding="async"></figure>
+      <div class="wc-in"><h3>Уход за кожей и материалами</h3><p class="wc-note">Очистители и кондиционеры для кожи, пропитки для ткани и алькантары — отталкивают воду и грязь, кожа не пересыхает и не трескается.</p><div class="wc-price">от 3 000 ₽</div></div>
+    </div>
+    <div class="c4 work-card">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/2019%20GAC%20GS8%20GE%20-%20Interior%201.jpg?width=800" alt="Озонирование салона" loading="lazy" decoding="async"></figure>
+      <div class="wc-in"><h3>Озонирование и запахи</h3><p class="wc-note">Генератор озона или сухого тумана обеззараживает салон и убирает стойкие запахи: табак, животные, пролитые жидкости.</p><div class="wc-price">от 2 000 ₽</div></div>
+    </div>
+    <div class="c4 work-card">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Automobile%20dashboard%20%2826139325763%29.jpg?width=800" alt="Полировка пластика салона" loading="lazy" decoding="async"></figure>
+      <div class="wc-in"><h3>Пластик и вставки</h3><p class="wc-note">Чистим и полируем пластиковые и металлические детали отделки: убираем налёт и мелкие царапины, возвращаем «свежий» вид.</p><div class="wc-price">от 1 000 ₽</div></div>
+    </div>
+    <div class="c4 work-card">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Windshield%20being%20dried%20%2828503609648%29.jpg?width=800" alt="Мойка лобового стекла изнутри" loading="lazy" decoding="async"></figure>
+      <div class="wc-in"><h3>Стёкла изнутри</h3><p class="wc-note">Моем стёкла без разводов, продуваем и очищаем решётки вентиляции, при необходимости снимаем и моем отдельные элементы.</p><div class="wc-price">от 1 000 ₽</div></div>
+    </div>
+  </div></div>
+  <div class="svc-group"><h3>Специализированные работы<i></i></h3><div class="g12 svc-grid">
+    <div class="c3 work-card">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Car%20repair%20garage%20in%20Brastad%20-%20cropped.jpg?width=800" alt="Работа с кузовом без покраски" loading="lazy" decoding="async"></figure>
+      <div class="wc-in"><h3>Удаление вмятин без покраски (PDR)</h3><p class="wc-note">Выправляем небольшие вмятины, если лак не повреждён. Быстрее и дешевле классического кузовного ремонта.</p><div class="wc-price">по объекту</div></div>
+    </div>
+    <div class="c3 work-card">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Car%20repair%20shop.jpg?width=800" alt="Локальная покраска элемента" loading="lazy" decoding="async"></figure>
+      <div class="wc-in"><h3>Сколы и царапины</h3><p class="wc-note">Локальная обработка или точечная покраска отдельных элементов — без перекраски всей детали целиком.</p><div class="wc-price">от 1 500 ₽</div></div>
+    </div>
+    <div class="c3 work-card">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Fully%20vinyl%20wraped%20car%20with%20pattern.jpg?width=800" alt="Авто в плёнке" loading="lazy" decoding="async"></figure>
+      <div class="wc-in"><h3>Антихром</h3><p class="wc-note">Снимаем или закрываем хромовые элементы — молдинги, окантовки — чёрной плёнкой или перекраской. Вид становится строже.</p><div class="wc-price">по объекту</div></div>
+    </div>
+    <div class="c3 work-card">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Water%20droplets%20cling%20to%20the%20surface%20of%20a%20car%20parked%20near%20a%20building%20on%20a%20cloudy%20day.jpg?width=800" alt="Машина после предпродажной подготовки" loading="lazy" decoding="async"></figure>
+      <div class="wc-in"><h3>Предпродажная подготовка</h3><p class="wc-note">Комплекс работ, чтобы машина выглядела максимально свежей: полировка, химчистка, защитные составы, устранение мелких дефектов.</p><div class="wc-price">от 25 000 ₽</div></div>
+    </div>
+  </div></div>
+</div></section>
+
+<!-- КОМАНДА -->
+<section id="team"><div class="wrap">
+  <h2>У нас работают профессионалы</h2>
+  <p class="sub">Каждый мастер ведёт свой участок: кто-то — ЛКП и покрытия, кто-то — салон. Никаких «универсалов на всё».</p>
+  <div class="g12">
+    <div class="c4 card"><b>Опыт от 5 лет</b><p>Мастера работают с ЛКП каждый день: от «паутинки» на старой Приоре до керамики на кроссоверах. Сотни запущенных машин за плечами — твой не будет первой.</p></div>
+    <div class="c4 card"><b>Сертификация по покрытиям</b><p>Керамику наносим по регламенту производителя: подготовка, выдержка слоёв, контроль. Гарантия по договору — не на словах.</p></div>
+    <div class="c4 card"><b>Один мастер — одна машина</b><p>Машина не передаётся между постами: от диагностики до выдачи её ведёт один человек. Он и отвечает за результат перед тобой.</p></div>
+  </div>
+</div></section>
+
+<!-- ТЕГИ -->
+<section class="tags"><div class="wrap">
+  <h2>Реставрируем то, от чего отказываются мойки</h2>
+  <p class="sub" style="margin-bottom:34px">Забери машину из трейд-ин, после долгой стоянки или «просто надоела» — приводи, посмотрим.</p>
+  <div class="tags-cloud">
+    <span class="tag hot">запущенный салон</span>
+    <span class="tag">запах табака</span>
+    <span class="tag hot">водный камень</span>
+    <span class="tag">голограммы ЛКП</span>
+    <span class="tag">паутинка на кузове</span>
+    <span class="tag">въевшаяся грязь</span>
+    <span class="tag">потёртый руль</span>
+    <span class="tag">мутные фары</span>
+    <span class="tag">следы животных в салоне</span>
+    <span class="tag">залитый багажник</span>
+    <span class="tag hot">после трейд-ин</span>
+    <span class="tag">после долгой стоянки</span>
+    <span class="tag">подготовка к продаже</span>
+    <span class="tag">жёлтые стёкла фар</span>
+    <span class="tag">просто надоел вид</span>
+  </div>
+  <p class="note">Ограничение одно: машина должна поддаваться реставрации — если кузов в грунте и салон сгорел, скажу честно ещё на диагностике. Всё остальное — вопрос сметы, а не возможности.</p>
+</div></section>
+
+<!-- РАБОТЫ -->
+<section id="works"><div class="wrap">
+  <h2>Недавние работы</h2>
+  <p class="sub">Объекты за последние месяцы: услуга, срок и смета, которую заплатил владелец.</p>
+  <div class="g12 works-grid">
+    <div class="c4 work-card">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Lucidatura%20Veicolo%20Auto%20Detailing.jpg?width=800" alt="Полировка кузова" loading="lazy" decoding="async"></figure>
+      <div class="wc-in"><h3>Полировка кузова</h3><div class="wc-meta">Седан · 9 часов работы</div><div class="wc-price">от 14 000 ₽</div><p class="wc-note">Голограммы после «гаражного» шлифования сняли полностью, вернули глубину цвета.</p></div>
+    </div>
+    <div class="c4 work-card">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A5%D0%B8%D0%BC%D1%87%D0%B8%D1%81%D1%82%D0%BA%D0%B0%20%D1%81%D0%B0%D0%BB%D0%BE%D0%BD%D0%B02.jpg?width=800" alt="Химчистка салона" loading="lazy" decoding="async"></figure>
+      <div class="wc-in"><h3>Химчистка салона</h3><div class="wc-meta">Седан · 1 день</div><div class="wc-price">от 9 000 ₽</div><p class="wc-note">Салон после трейд-ин: запах убрали за один цикл экстракции, потолок — без разводов.</p></div>
+    </div>
+    <div class="c4 work-card">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Auto%20wash%20interior.jpg?width=800" alt="Детейлинг-мойка" loading="lazy" decoding="async"></figure>
+      <div class="wc-in"><h3>Детейлинг-мойка</h3><div class="wc-meta">Toyota RAV4 · 2 часа</div><div class="wc-price">от 2 500 ₽</div><p class="wc-note">Двухфазная мойка, обезжиривание, сушка сжатым воздухом — без микроцарапин от тряпки.</p></div>
+    </div>
+    <div class="c4 work-card">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Headlight%20polishing.jpg?width=800" alt="Полировка фар" loading="lazy" decoding="async"></figure>
+      <div class="wc-in"><h3>Полировка фар</h3><div class="wc-meta">Седан · 1,5 часа</div><div class="wc-price">от 2 500 ₽</div><p class="wc-note">Сняли жёлтый налёт, защитили лаком — свет стал заметно ярче в ночи.</p></div>
+    </div>
+    <div class="c4 work-card">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Water%20beads%20cover%20the%20surface%20of%20a%20black%20car%20parked%20outside%20as%20rain%20falls%20steadily.jpg?width=800" alt="Керамическое покрытие" loading="lazy" decoding="async"></figure>
+      <div class="wc-in"><h3>Керамика 12 мес</h3><div class="wc-meta">Кроссовер · 1 день</div><div class="wc-price">от 18 000 ₽</div><p class="wc-note">Вода собирается в капли и скатывается. Гарантия по договору — 12 месяцев.</p></div>
+    </div>
+    <div class="c4 work-card">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0%20%D0%B0%D0%BD%D1%82%D0%B8%D0%B3%D1%80%D0%B0%D0%B2%D0%B8%D0%B9%D0%BD%D0%BE%D0%B9%20%D0%BF%D0%BB%D0%B5%D0%BD%D0%BA%D0%B8%20%D0%BD%D0%B0%20%D0%BA%D0%B0%D0%BF%D0%BE%D1%82.jpg?width=800" alt="Оклейка капота плёнкой" loading="lazy" decoding="async"></figure>
+      <div class="wc-in"><h3>Оклейка капота плёнкой</h3><div class="wc-meta">Седан · 1 день</div><div class="wc-price">по объекту</div><p class="wc-note">Полиуретан на «зонах риска»: капот, бампер, фары. Защита от сколов и пескоструя.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ЦЕНЫ -->
+<section id="prices"><div class="wrap">
+  <h2>Ориентиры по услугам</h2>
+  <p class="sub" style="margin-bottom:30px">Средние вилки по магнитогорску за последние месяцы. Точная смета — после диагностики толщиномером.</p>
+  <div class="prices">
+    <div class="price-row"><span class="p-dot"></span><div class="p-main"><div class="p-name"><b>Детейлинг-мойка</b></div><div class="p-desc">подготовка к работе или к продаже</div></div><span class="p-price">2–5 тыс.</span></div>
+    <div class="price-row"><span class="p-dot"></span><div class="p-main"><div class="p-name"><b>Химчистка салона</b></div><div class="p-desc">запахи, пятна, кожа, потолок</div></div><span class="p-price">8–18 тыс.</span></div>
+    <div class="price-row"><span class="p-dot"></span><div class="p-main"><div class="p-name"><b>Полировка кузова</b></div><div class="p-desc">голограммы, паутинка, царапины</div></div><span class="p-price">12–28 тыс.</span></div>
+    <div class="price-row"><span class="p-dot"></span><div class="p-main"><div class="p-name"><b>Керамика</b></div><div class="p-desc">защита 12 мес, гарантия по договору</div></div><span class="p-price">15–35 тыс.</span></div>
+    <div class="price-row"><span class="p-dot"></span><div class="p-main"><div class="p-name"><b>Полировка фар</b></div><div class="p-desc">прозрачность, яркость света, защита</div></div><span class="p-price">2–4 тыс.</span></div>
+    <div class="price-row"><span class="p-dot"></span><div class="p-main"><div class="p-name"><b>Чернение пластика и резины</b></div><div class="p-desc">свежий вид за час работы</div></div><span class="p-price">1–2 тыс.</span></div>
+    <div class="price-row"><span class="p-dot"></span><div class="p-main"><div class="p-name"><b>Оклейка полиуретаном</b></div><div class="p-desc">защита от сколов, зона или весь кузов</div></div><span class="p-price">60–150 тыс.</span></div>
+    <div class="price-row"><span class="p-dot"></span><div class="p-main"><div class="p-name"><b>Комплекс «как из салона»</b></div><div class="p-desc">мойка + полировка + химчистка + керамика</div></div><span class="p-price">25–60 тыс.</span></div>
+  </div>
+  <p class="fine">Вилки — для легковых в обычном состоянии. Запущенные машины и кроссоверы — ближе к верхней границе. Премиум и оклейка — считаем по объекту.</p>
+</div></section>
+
+<!-- ОФИС -->
+<section id="office"><div class="wrap">
+  <h2>Студия</h2>
+  <p class="sub">Приезжай по адресу — осмотр и запись прямо в студии, рядом парковка. Заберём машину и по всему городу, если так удобнее.</p>
+  <div class="g12">
+    <div class="c4 office-card">
+      <h3>Студия детейлинга</h3>
+      <ul>
+        <li><b>Адрес</b> — пр. Ленина, 71, бокс 2</li>
+        <li><b>Часы работы</b> — ежедневно 9:00–21:00</li>
+        <li><b>Телефон</b> — <a href="tel:+79000000000" style="color:var(--acc);text-decoration:none">+7 900 000-00-00</a></li>
+        <li><b>Трансфер</b> — заберём и привезём машину бесплатно при заказе от 15 тыс.</li>
+      </ul>
+      <a class="btn btn-ghost" href="https://yandex.ru/maps/?rtext=~55.173500,61.370300" target="_blank" rel="noopener">Проложить маршрут</a>
+    </div>
+    <div class="c8 map-wrap">
+      <iframe src="https://yandex.ru/map-widget/v1/?ll=61.370300%2C55.173500&z=16&pt=61.370300,55.173500,pm2rdm" title="Карта — студия детейлинга" loading="lazy" allowfullscreen></iframe>
+    </div>
+  </div>
+</div></section>
+
+<!-- FAQ -->
+<section id="faq"><div class="wrap">
+  <h2>Частые вопросы</h2>
+  <p class="sub">Коротко о том, о чём спрашивают чаще всего. Нет твоего вопроса — задай по телефону или в заявке.</p>
+  <div class="faq-list">
+    <div class="faq-item"><button class="faq-q" type="button">Сколько занимает комплекс «как из салона»?<span class="fx">+</span></button><div class="faq-a"><p>Легковая — 8–10 часов, кроссовер — до полутора дней. Сдаём в тот же день или на следующее утро — зависит от записи и объёма химчистки.</p></div></div>
+    <div class="faq-item"><button class="faq-q" type="button">Чем керамика лучше воска?<span class="fx">+</span></button><div class="faq-a"><p>Воск живёт 2–3 мойки, керамика — до года и с гарантией по договору. Вода собирается в капли и скатывается, грязь отмывается проще, блеск не «сдувается» после первой мойки.</p></div></div>
+    <div class="faq-item"><button class="faq-q" type="button">Уберёте глубокие царапины до грунта?<span class="fx">+</span></button><div class="faq-a"><p>Честно: до грунта — только частично, полное удаление без покраски невозможно. Замеряем толщиномером до начала и показываю, что реально выйдет, — смета под это и составляется.</p></div></div>
+    <div class="faq-item"><button class="faq-q" type="button">Машина грязная, вы отмоете?<span class="fx">+</span></button><div class="faq-a"><p>Конечно: детейлинг-мойка входит в любой комплекс. Грязь, налёт и следы эксплуатации — нормальный стартовый пункт, а не проблема.</p></div></div>
+    <div class="faq-item"><button class="faq-q" type="button">Заберёте машину из дома или с работы?<span class="fx">+</span></button><div class="faq-a"><p>Да. Трансфер по городу бесплатный при заказе от 15 тысяч — забираем до работы и привозим после выдачи, время согласуем при записи.</p></div></div>
+    <div class="faq-item"><button class="faq-q" type="button">Гарантия на керамику — как это работает?<span class="fx">+</span></button><div class="faq-a"><p>12 месяцев или до 20 моек. Уход по памятке, которую выдаём вместе с машиной. Раз в полгода — бесплатный осмотр покрытия и обновление при необходимости.</p></div></div>
+  </div>
+</div></section>
+
+<!-- ЗАЯВКА -->
+<section id="book" class="book"><div class="wrap">
+  <h2>Записаться за минуту.</h2>
+  <p class="lead">Оставь заявку — перезвоню в течение получаса, отвечу на пару вопросов и предложу окно на сегодня или завтра.</p>
+  <div class="book-grid">
+    <div>
+      <a class="book-tel" href="tel:+79000000000">+7 900 000-00-00</a>
+      <br>
+      <a class="book-wa" href="https://wa.me/79000000000?text=Здравствуйте! Хочу записать авто на детейлинг" target="_blank" rel="noopener">Написать в WhatsApp</a>
+      <small>Фото кузова и салона можно прислать в мессенджер на этот номер — отвечаю до полуночи.</small>
+    </div>
+    <form class="b-form" id="bform" novalidate>
+      <div><label for="f-serv">Что нужно сделать</label>
+        <select id="f-serv">
+          <option value="Комплекс «как из салона»">Комплекс «как из салона»</option>
+          <option value="Детейлинг-мойка">Детейлинг-мойка</option>
+          <option value="Химчистка салона">Химчистка салона</option>
+          <option value="Полировка кузова">Полировка кузова</option>
+          <option value="Керамика">Керамика</option>
+          <option value="Другое">Другое</option>
+        </select>
+      </div>
+      <div><label for="f-auto">Автомобиль</label><input type="text" id="f-auto" placeholder="Марка, год, состояние"></div>
+      <div><label for="f-name">Имя</label><input type="text" id="f-name" placeholder="Как к тебе обращаться"></div>
+      <div><label for="f-phone">Телефон</label><input type="text" id="f-phone" inputmode="tel" placeholder="+7 ХХХ ХХХ-ХХ-ХХ"></div>
+      <div><label for="f-note">Что важно знать (необязательно)</label><textarea id="f-note" placeholder="Например: салон после аренды, кузов с водным камнем"></textarea></div>
+      <p class="b-err" id="b-err">Заполни имя и телефон — иначе не смогу перезвонить.</p>
+      <button class="btn btn-acc" type="submit" style="width:100%">Отправить заявку</button>
+      <p class="b-note">Нажимая кнопку, ты соглашаешься на обработку контактных данных для обратного звонка.</p>
+      <div class="b-ok" id="b-ok">Заявка принята. Перезвоню в течение получаса — держи телефон под рукой.</div>
+    </form>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap foot-in">
+  <a class="logo" href="#top">детейлинг<em>.</em>мгт</a>
+  <nav>
+    <a href="#formula">Как это работает</a><a href="#services">Услуги</a><a href="#works">Работы</a><a href="#prices">Цены</a><a href="#office">Студия</a><a href="#faq">Вопросы</a>
+  </nav>
+</div></footer>
+
+<div class="mob-bar">
+  <a class="btn btn-acc" href="#book">Записаться</a>
+  <a class="btn btn-ghost" href="tel:+79000000000">Позвонить</a>
+</div>
+<button class="to-top" id="toTop" aria-label="Наверх">↑</button>
+
+<script>
+(function(){
+  var nav=document.getElementById('nav'),burger=document.getElementById('burger');
+  burger.addEventListener('click',function(){nav.classList.toggle('open')});
+  nav.addEventListener('click',function(e){if(e.target.closest('a'))nav.classList.remove('open')});
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){q.parentElement.classList.toggle('open')});
+  });
+
+  var ph=document.getElementById('f-phone');
+  ph.addEventListener('input',function(){
+    var d=ph.value.replace(/\D/g,'');
+    if(d.startsWith('8'))d='7'+d.slice(1);
+    if(d.startsWith('9'))d='7'+d;
+    d=d.slice(0,11);
+    var r='+7';
+    if(d.length>1)r+=' '+d.slice(1,4);
+    if(d.length>4)r+=' '+d.slice(4,7);
+    if(d.length>7)r+='-'+d.slice(7,9);
+    if(d.length>9)r+='-'+d.slice(9,11);
+    ph.value=r;
+  });
+
+  document.getElementById('bform').addEventListener('submit',function(e){
+    e.preventDefault();
+    var ok=document.getElementById('f-name').value.trim().length>1&&ph.value.replace(/\D/g,'').length===11;
+    var form=document.getElementById('bform');
+    form.classList.toggle('invalid',!ok);
+    document.getElementById('b-ok').style.display=ok?'block':'none';
+    if(ok)form.querySelector('button[type=submit]').textContent='Заявка отправлена ✓';
+  });
+
+  var top=document.getElementById('toTop');
+  addEventListener('scroll',function(){top.classList.toggle('show',scrollY>900)},{passive:true});
+  top.addEventListener('click',function(){scrollTo({top:0,behavior:'smooth'})});
+})();
+</script>
+</body>
+</html>
